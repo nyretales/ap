@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2B1030">
+<title>ArungPalakka Apparel — Wear the Heritage. Own the Identity.</title>
+<meta name="description" content="ArungPalakka Apparel — The Bugis Heritage Collection. Kaos premium berkisah dari Bone, Sulawesi Selatan. Coming soon awal 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" as="image" href="assets/fabric-bg.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="intro" id="intro" aria-label="Welcome">
+  <div class="intro-glow"></div>
+  <div class="intro-gallery" aria-hidden="true"><div class="intro-track" id="introTrack"></div></div>
+  <div class="intro-shade"></div>
+  <!-- tombol masuk: pil kaca cair dengan logo kecil di tengah (WebGL, digambar glass-button.js).
+       <button> bening di atas kaca itulah yang sungguh diklik / difokus. -->
+  <div class="glass" data-glass>
+    <div class="glass__slot" data-slot>
+      <canvas class="glass__scene" data-canvas aria-hidden="true"></canvas>
+      <button class="glass__btn" id="enterStore" type="button" data-btn aria-label="Masuk ke ArungPalakka Apparel">
+        <img class="glass__logo" src="assets/logo-entry.webp" alt="" width="56" height="56">
+      </button>
+    </div>
+  </div>
+  <div class="entry-caption"><b>THE LEGACY LIVES ON</b><span>ARUNGPALAKKA APPAREL · COMING SOON — EARLY 2027</span><em>Ketuk tombol untuk masuk</em></div>
+</section>
+
+<div class="store" id="store">
+  <div class="fabric" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home"><img src="assets/logo.png" alt=""><span>ARUNGPALAKKA<small>APPAREL · BONE, SULSEL</small></span></a>
+    <nav class="desktop-nav"><a href="#shop">Koleksi</a><a href="#collections">Cerita</a><a href="#sell">Pre-order</a></nav>
+    <div class="header-actions">
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Wear the<br>heritage.<br><em>Own the identity.</em></h1>
+        <p class="hero-desc">Kaos premium yang membawa cerita Bugis Bone: keberanian, kehormatan, dan identitas yang patut dikenakan. Dari Bone, untuk Indonesia.</p>
+      </div>
+      <div class="hero-art">
+        <div class="head-stage" id="headStage"><img class="head-main" src="assets/arung-palakka-head.webp" alt="Ilustrasi kepala Arung Palakka bermahkota"></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Wear the heritage. Own the identity."><div class="ticker-track"><span>WEAR THE HERITAGE <b>✳</b> OWN THE IDENTITY <b>✳</b> FROM BONE, SOUTH SULAWESI <b>✳</b> THE LEGACY LIVES ON <b>✳</b> WEAR THE HERITAGE <b>✳</b> OWN THE IDENTITY <b>✳</b> FROM BONE, SOUTH SULAWESI <b>✳</b> THE LEGACY LIVES ON <b>✳</b> WEAR THE HERITAGE <b>✳</b> OWN THE IDENTITY <b>✳</b> FROM BONE, SOUTH SULAWESI <b>✳</b> THE LEGACY LIVES ON <b>✳</b> </span><span aria-hidden="true">WEAR THE HERITAGE <b>✳</b> OWN THE IDENTITY <b>✳</b> FROM BONE, SOUTH SULAWESI <b>✳</b> THE LEGACY LIVES ON <b>✳</b> WEAR THE HERITAGE <b>✳</b> OWN THE IDENTITY <b>✳</b> FROM BONE, SOUTH SULAWESI <b>✳</b> THE LEGACY LIVES ON <b>✳</b> WEAR THE HERITAGE <b>✳</b> OWN THE IDENTITY <b>✳</b> FROM BONE, SOUTH SULAWESI <b>✳</b> THE LEGACY LIVES ON <b>✳</b> </span></div></section>
+
+    <section class="section shop-section" id="shop">
+      <!-- tampilan 1: kartu kategori (klik = kartu terbalik, tampil satu kaos acak) -->
+      <div id="catView">
+        <div class="section-heading">
+          <div><h2>Setiap desain<br><em>punya cerita.</em></h2></div>
+          <p class="section-note">14 koleksi, masing-masing lahir dari sejarah, tradisi, dan nilai Bugis Bone. Ketuk kartu untuk membaliknya, lalu ketuk kaosnya untuk membuka koleksi.</p>
+        </div>
+        <!-- Lapisan Agentic Liquid Glass: Bento Showcase (BARU) -->
+        <section class="bento-showcase" aria-label="Sorotan koleksi">
+          <div class="bento-grid">
+            <article class="bento-item bento-hero glass-card" data-id="2" tabindex="0" role="button" aria-label="Lihat Arung Palakka">
+              <img src="assets/tees/t/02.webp" alt="" loading="lazy" decoding="async">
+              <div class="bento-caption"><span>BEST SELLER</span><h3>Arung Palakka</h3><small>Historical · Majestic</small></div>
+            </article>
+            <article class="bento-item glass-card" data-id="5" tabindex="0" role="button" aria-label="Lihat Bugis Typografi">
+              <img src="assets/tees/t/47.webp" alt="" loading="lazy" decoding="async">
+              <div class="bento-caption"><h3>Typografi</h3></div>
+            </article>
+            <article class="bento-item glass-card" data-id="10" tabindex="0" role="button" aria-label="Lihat Phinisi">
+              <img src="assets/tees/t/80.webp" alt="" loading="lazy" decoding="async">
+              <div class="bento-caption"><h3>Phinisi</h3></div>
+            </article>
+            <article class="bento-item bento-wide glass-card" data-id="6" tabindex="0" role="button" aria-label="Lihat AP Full Print">
+              <img src="assets/tees/t/57.webp" alt="" loading="lazy" decoding="async">
+              <div class="bento-caption"><span>PREMIUM</span><h3>AP Full Print</h3></div>
+            </article>
+            <article class="bento-item bento-agent glass-card" id="bentoAgent">
+              <div class="dot" aria-hidden="true"></div>
+              <h3>Biar Kurator<br><em>pilihkan.</em></h3>
+              <p>Ceritakan gayamu, dapat 3 rekomendasi + alasannya.</p>
+              <button class="button button-lime" id="openCuratorBento" type="button" aria-haspopup="dialog">Mulai <span>↗</span></button>
+            </article>
+          </div>
+        </section>
+        <button class="agent-cta glass-card" id="openCurator" type="button" aria-haspopup="dialog">
+          <span class="dot" aria-hidden="true"></span>
+          <span><b>Kurator Heritage</b><br><small>Ceritakan gayamu, saya carikan kaosnya</small></span>
+        </button>
+        <div class="cat-grid" id="catGrid"></div>
+        <div class="load-note">MORE DESIGNS COMING SOON <span>✳</span></div>
+      </div>
+      <!-- tampilan 2: halaman utama satu kategori (daftar kaos + harga) -->
+      <div id="catPage" hidden></div>
+    </section>
+
+    <section class="collection-band" id="collections">
+      <div class="collection-image"><img src="assets/komunitas.webp" alt="Sepuluh orang bergaya streetwear dengan kaos full print ArungPalakka di depan dinding beton" loading="lazy"></div>
+      <div class="collection-copy"><p class="eyebrow">THE STORY BEHIND EVERY DESIGN</p><h2>Bukan sekadar<br><em>kaos.</em></h2><p>Setiap simbol menyimpan makna. Setiap karya membawa identitas. Dari badik, phinisi, hingga aksara Lontara, tiap desain hadir bersama kartu cerita dan QR menuju kisahnya di ArungPalakka.com.</p><a href="#shop" class="button button-dark">Baca kisah koleksi <span>↗</span></a></div>
+    </section>
+
+    <section class="sell-section" id="sell">
+      <div class="sell-intro"><p class="eyebrow">COMING SOON — EARLY 2027</p><h2>Jadilah yang<br><em>pertama.</em></h2><p>ArungPalakka Apparel segera hadir. Daftarkan minatmu, tim kami akan menghubungi lewat WhatsApp saat pre-order dibuka.</p><div class="sell-points"><span>01 / Pilih koleksi favorit</span><span>02 / Kirim data via WhatsApp</span><span>03 / Dapat info pre-order lebih dulu</span></div></div>
+      <form class="sell-form" id="sellForm">
+        <div class="form-top"><span>EARLY ACCESS LIST</span><span>↗ 01—03</span></div>
+        <label>Nama kamu<input name="name" required placeholder="Nama lengkap"></label>
+        <label>Nomor WhatsApp<input name="phone" required type="tel" placeholder="08xxxxxxxxxx"></label>
+        <div class="form-row"><label>Koleksi favorit<select name="category" id="sellCollection"></select></label><label>Ukuran<select name="size"><option>S</option><option>M</option><option>L</option><option selected>XL</option><option>XXL</option></select></label></div>
+        <label>Catatan (opsional)<textarea name="description" rows="3" placeholder="Warna favorit, jumlah, atau pertanyaan lain..."></textarea></label>
+        <button class="button button-lime" type="submit">Daftar via WhatsApp <span>↗</span></button>
+        <small class="form-hint">WhatsApp akan terbuka dengan pesan siap kirim. Kamu bisa mengeditnya sebelum mengirim.</small>
+      </form>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">DARI BONE, UNTUK INDONESIA</p><h2>Merawat warisan. <em>Mengenakan kebanggaan.</em></h2></div><a href="https://wa.me/6282319527214" target="_blank" rel="noopener" class="button button-light">Hubungi kami <span>↗</span></a>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><img src="assets/logo.png" alt=""><span>ARUNGPALAKKA<small>APPAREL · BONE, SULSEL</small></span></a><p>Wear the heritage. Own the identity.</p><div><a href="#shop">Koleksi</a><a href="#sell">Pre-order</a><a href="https://wa.me/6282319527214" target="_blank" rel="noopener">WhatsApp</a></div><small>© 2026 ARUNGPALAKKA.COM · ALL RIGHTS RESERVED.</small></footer>
+</div>
+
+<div class="product-modal" id="productModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div><div class="modal-card"><button class="modal-close" data-close aria-label="Tutup">×</button><div class="modal-image"><img id="modalImage" src="" alt=""><div class="modal-thumbs" id="modalThumbs"></div></div><div class="modal-info"><p class="eyebrow" id="modalCategory"></p><h2 id="modalName"></h2><p id="modalDescription"></p><blockquote class="modal-pesan" id="modalPesan"></blockquote><div class="modal-reasons" id="modalReasons" hidden><p class="reasons-label">✦ Kurator bilang:</p><div class="reasons-chips" id="reasonsChips"></div></div><div class="modal-price" id="modalPrice"></div><label>Ukuran<select id="modalSize"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></label><label>Jumlah<div class="quantity"><button id="qtyMinus" type="button">−</button><span id="qtyValue">1</span><button id="qtyPlus" type="button">+</button></div></label><button class="button button-lime modal-order" id="modalOrder">Pre-order via WhatsApp <span>↗</span></button><small>Konfirmasi ketersediaan, warna, dan ongkir melalui WhatsApp.</small></div></div>
+</div>
+<!-- Kurator Heritage (BARU): pil melayang + sheet kaca. Tersembunyi sampai enterStore() selesai. -->
+<button class="agent-pill" id="agentPill" type="button" aria-label="Buka Kurator Heritage" aria-haspopup="dialog">
+  <img src="assets/favicon.png" alt="" width="32" height="32">
+  <span>Bingung pilih dari <span id="agentPillCount">181</span> desain? Saya bantu.</span>
+  <span class="dot" aria-hidden="true"></span>
+</button>
+<div class="curator-overlay" id="curatorOverlay" hidden>
+  <div class="curator-sheet" id="curatorSheet" role="dialog" aria-modal="true" aria-labelledby="curatorTitle">
+    <div class="curator-top">
+      <p class="curator-name"><span class="dot" aria-hidden="true"></span><b id="curatorTitle">Kurator Heritage</b></p>
+      <button class="close" id="curatorClose" type="button" aria-label="Tutup Kurator">×</button>
+    </div>
+    <div class="curator-body" id="curatorBody" aria-live="polite"></div>
+    <div class="curator-foot"><button class="curator-redo" id="curatorRedo" type="button">↺ Ulangi</button><button class="curator-off" id="curatorOff" type="button">Matikan Kurator</button></div>
+  </div>
+</div>
+<script src="script.js"></script>
+<script src="curator.js"></script>
+<script src="glass-button.js"></script>
+</body>
+</html>
